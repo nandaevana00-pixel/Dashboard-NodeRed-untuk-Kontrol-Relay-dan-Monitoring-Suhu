@@ -1,0 +1,992 @@
+[
+    {
+        "id": "b1f7988ac9163b93",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "cdd5f07593b6e42d",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "2f65868c913c98b1",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "tab_iot",
+        "type": "tab",
+        "label": "Pertemuan 10 - Kontrol LED",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "757212e1fe62547a",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "cab1e1bb31440dd4",
+        "type": "ui_group",
+        "name": "monitoring ruangan",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": true,
+        "className": ""
+    },
+    {
+        "id": "c41382161bd02a7b",
+        "type": "ui_tab",
+        "name": "Monitoring Ruangan",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c0ddc6ee64b8deab",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "b495be1ae8725035",
+        "type": "ui_group",
+        "name": "",
+        "tab": "c41382161bd02a7b",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5ffac214e7d6ee73",
+        "type": "ui_tab",
+        "name": "Kontrol",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "49080057c1724bdb",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "5ffac214e7d6ee73",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3610aec61f9acb37",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "5ffac214e7d6ee73",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f4842674d27aef0c",
+        "type": "ui_group",
+        "name": "",
+        "tab": "c41382161bd02a7b",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "mqtt_broker_config",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "node-red-backend",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": 15,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "087fcf6442e26721",
+        "type": "websocket-listener",
+        "path": "/ws/suhu",
+        "wholemsg": "false"
+    },
+    {
+        "id": "971bb39fbf1d983a",
+        "type": "sqlitedb",
+        "db": "C:/IoTKampus_2310020085/sensor_history.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "mqtt_broker_local",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Lokal",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "NodeRED-Dashboard",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "tab_dashboard",
+        "type": "ui_tab",
+        "z": "tab_iot",
+        "name": "IoT Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "grp_monitoring",
+        "type": "ui_group",
+        "z": "tab_iot",
+        "name": "Monitoring",
+        "tab": "tab_dashboard",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "grp_kontrol",
+        "type": "ui_group",
+        "z": "tab_iot",
+        "name": "Kontrol",
+        "tab": "tab_dashboard",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "97f983f6c9a11757",
+        "type": "mqtt in",
+        "z": "b1f7988ac9163b93",
+        "name": "",
+        "topic": "kelas/iot/suhu",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "757212e1fe62547a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 190,
+        "y": 240,
+        "wires": [
+            [
+                "1ab52dceae6f3237",
+                "039c63ec2cc5cea7"
+            ]
+        ]
+    },
+    {
+        "id": "1ab52dceae6f3237",
+        "type": "ui_gauge",
+        "z": "b1f7988ac9163b93",
+        "name": "",
+        "group": "f4842674d27aef0c",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Suhu °C",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 460,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "039c63ec2cc5cea7",
+        "type": "ui_chart",
+        "z": "b1f7988ac9163b93",
+        "name": "",
+        "group": "b495be1ae8725035",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "label": "Grafik Suhu",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "50",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 470,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "51977ad1ff3d7dd9",
+        "type": "ui_switch",
+        "z": "b1f7988ac9163b93",
+        "name": "",
+        "label": "Lampu",
+        "tooltip": "",
+        "group": "49080057c1724bdb",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 190,
+        "y": 400,
+        "wires": [
+            [
+                "7bfc9ee84b71642e"
+            ]
+        ]
+    },
+    {
+        "id": "7bfc9ee84b71642e",
+        "type": "mqtt out",
+        "z": "b1f7988ac9163b93",
+        "name": "",
+        "topic": "kelas/iot/lampu/control",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "757212e1fe62547a",
+        "x": 420,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "2d2f03eba28c0d4f",
+        "type": "mqtt out",
+        "z": "cdd5f07593b6e42d",
+        "name": "",
+        "topic": "kelas/iot/lampu/control",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "757212e1fe62547a",
+        "x": 500,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "1b70119720a5a1b9",
+        "type": "ui_switch",
+        "z": "cdd5f07593b6e42d",
+        "name": "",
+        "label": "lampu",
+        "tooltip": "",
+        "group": "3610aec61f9acb37",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 230,
+        "y": 280,
+        "wires": [
+            [
+                "2d2f03eba28c0d4f"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_sensor_in",
+        "type": "mqtt in",
+        "z": "2f65868c913c98b1",
+        "name": "Subscribe Sensor",
+        "topic": "iotkampus/2310020085/iot/sensor",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_config",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 120,
+        "y": 160,
+        "wires": [
+            [
+                "store_sensor"
+            ]
+        ]
+    },
+    {
+        "id": "store_sensor",
+        "type": "function",
+        "z": "2f65868c913c98b1",
+        "name": "Simpan Data Sensor",
+        "func": "//Simpan ke context flow\nvar data = (typeof msg.payload == \"string\") ? JSON.parse(msg.payload) : msg.payload;\ndata.received=new Date().toISOString();\nflow.set('lastSensor',data);\n\n//Simpan history (max 50 data)\nvar history=flow.get('history')||[];\nhistory.push(data);\nif (history.length > 50) history.shift() \nflow.set('history',history);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 160,
+        "wires": [
+            [
+                "debug_sensor",
+                "d9f1d89838b9dd79"
+            ]
+        ]
+    },
+    {
+        "id": "debug_sensor",
+        "type": "debug",
+        "z": "2f65868c913c98b1",
+        "name": "Log Sensor",
+        "active": true,
+        "complete": "payload",
+        "x": 610,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "http_get_suhu",
+        "type": "http in",
+        "z": "2f65868c913c98b1",
+        "name": "GET /api/suhu",
+        "url": "/api/suhu",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 320,
+        "wires": [
+            [
+                "resp_suhu"
+            ]
+        ]
+    },
+    {
+        "id": "resp_suhu",
+        "type": "function",
+        "z": "2f65868c913c98b1",
+        "name": "Build Response Suhu",
+        "func": "var data = flow.get('lastSensor') || {suhu: null, kelembaban: null, timestamp: null};\nmsg.payload = {\n    status: 'success',\n    data: data,\n    server_time: new Date().toISOString()\n};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 320,
+        "wires": [
+            [
+                "http_resp_suhu"
+            ]
+        ]
+    },
+    {
+        "id": "http_resp_suhu",
+        "type": "http response",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "statusCode": "200",
+        "headers": {},
+        "x": 600,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "http_get_history",
+        "type": "http in",
+        "z": "2f65868c913c98b1",
+        "name": "GET /api/history",
+        "url": "/api/history",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 120,
+        "y": 380,
+        "wires": [
+            [
+                "resp_history"
+            ]
+        ]
+    },
+    {
+        "id": "resp_history",
+        "type": "function",
+        "z": "2f65868c913c98b1",
+        "name": "Build Response History",
+        "func": "var history = flow.get('history') || [];\nmsg.payload = {\n    status: 'success',\n    count: history.length,\n    data: history\n};\nmsg.headers = {'Access-Control-AllowOrigin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "x": 350,
+        "y": 380,
+        "wires": [
+            [
+                "http_resp_history"
+            ]
+        ]
+    },
+    {
+        "id": "http_resp_history",
+        "type": "http response",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "statusCode": "200",
+        "headers": {},
+        "x": 600,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "http_post_kontrol",
+        "type": "http in",
+        "z": "2f65868c913c98b1",
+        "name": "POST /api/kontrol",
+        "url": "/api/kontrol",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 120,
+        "y": 480,
+        "wires": [
+            [
+                "proc_kontrol"
+            ]
+        ]
+    },
+    {
+        "id": "proc_kontrol",
+        "type": "function",
+        "z": "2f65868c913c98b1",
+        "name": "Validasi & Publish",
+        "func": "var body = msg.payload;\nif (!body.device || !body.action) {\n    msg.statusCode = 400;\n    msg.payload = {status: 'error', message: 'device dan action wajib diisi'};\n    msg.headers = {'Access-Control-Allow-Origin': '*'};\n    return msg;\n}\n\n// Publish ke MQTT\nvar mqttMsg = {payload: body, topic: 'iot/kontrol'};\nnode.send([null, mqttMsg]);\n\nmsg.statusCode = 200;\nmsg.payload = {\n    status: 'success',\n    message: 'Perintah terkirim',\n    sent: body\n};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn [msg, null];",
+        "outputs": 2,
+        "x": 330,
+        "y": 460,
+        "wires": [
+            [
+                "http_resp_kontrol"
+            ],
+            [
+                "mqtt_publish_kontrol"
+            ]
+        ]
+    },
+    {
+        "id": "http_resp_kontrol",
+        "type": "http response",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "x": 590,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "mqtt_publish_kontrol",
+        "type": "mqtt out",
+        "z": "2f65868c913c98b1",
+        "name": "Publish Kontrol",
+        "topic": "iotkampus/2310020085/iot/kontrol",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_config",
+        "x": 600,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "http_cors",
+        "type": "http in",
+        "z": "2f65868c913c98b1",
+        "name": "OPTIONS CORS",
+        "url": "/api/*",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 120,
+        "y": 540,
+        "wires": [
+            [
+                "cors_resp"
+            ]
+        ]
+    },
+    {
+        "id": "cors_resp",
+        "type": "function",
+        "z": "2f65868c913c98b1",
+        "name": "CORS Headers",
+        "func": "msg.statusCode = 204;\nmsg.payload = '';\nmsg.headers = {\n    'AccessControl-Allow-Origin': '*',\n    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',\n    'Access-Control-Allow-Headers': 'Content-Type'\n};\nreturn msg;",
+        "outputs": 1,
+        "x": 340,
+        "y": 540,
+        "wires": [
+            [
+                "cors_http_resp"
+            ]
+        ]
+    },
+    {
+        "id": "cors_http_resp",
+        "type": "http response",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "x": 550,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "d9f1d89838b9dd79",
+        "type": "websocket out",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "server": "087fcf6442e26721",
+        "client": "",
+        "x": 620,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "d7d37f6d8a0a7a12",
+        "type": "websocket in",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "server": "087fcf6442e26721",
+        "client": "",
+        "x": 390,
+        "y": 260,
+        "wires": [
+            [
+                "cd844b3a1cd4143b"
+            ]
+        ]
+    },
+    {
+        "id": "cd844b3a1cd4143b",
+        "type": "debug",
+        "z": "2f65868c913c98b1",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "9c2aef764f5e9962",
+        "type": "inject",
+        "z": "2f65868c913c98b1",
+        "name": "",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            },
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "CREATE TABLE IF NOT EXISTS sensor_logs (   id INTEGER PRIMARY KEY AUTOINCREMENT,   suhu REAL,   kelembaban REAL,   timestamp TEXT,   received TEXT );",
+        "payload": "",
+        "payloadType": "str",
+        "x": 890,
+        "y": 260,
+        "wires": [
+            [
+                "70c5b28b5a444d0c"
+            ]
+        ]
+    },
+    {
+        "id": "70c5b28b5a444d0c",
+        "type": "sqlite",
+        "z": "2f65868c913c98b1",
+        "mydb": "971bb39fbf1d983a",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "",
+        "x": 1180,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "mqtt_in_suhu",
+        "type": "mqtt in",
+        "z": "tab_iot",
+        "name": "Suhu dari Python",
+        "topic": "iot/kelas/sensor/suhu",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "inputs": 0,
+        "x": 180,
+        "y": 100,
+        "wires": [
+            [
+                "fn_parse_suhu"
+            ]
+        ]
+    },
+    {
+        "id": "fn_parse_suhu",
+        "type": "function",
+        "z": "tab_iot",
+        "name": "Parse Float",
+        "func": "msg.payload = parseFloat(msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "x": 400,
+        "y": 100,
+        "wires": [
+            [
+                "ui_gauge_suhu"
+            ]
+        ]
+    },
+    {
+        "id": "ui_gauge_suhu",
+        "type": "ui_gauge",
+        "z": "tab_iot",
+        "name": "Suhu",
+        "group": "grp_monitoring",
+        "order": 1,
+        "width": "6",
+        "height": "4",
+        "gtype": "gage",
+        "title": "Suhu (°C)",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 50,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 620,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "ui_switch_led",
+        "type": "ui_switch",
+        "z": "tab_iot",
+        "name": "Kontrol LED",
+        "label": "LED",
+        "tooltip": "Klik untuk ON/OFF",
+        "group": "grp_kontrol",
+        "order": 1,
+        "width": "6",
+        "height": "2",
+        "passthru": false,
+        "decouple": "false",
+        "topic": "iot/kelas/aktuator/led",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "x": 180,
+        "y": 200,
+        "wires": [
+            [
+                "mqtt_out_led"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_led",
+        "type": "mqtt out",
+        "z": "tab_iot",
+        "name": "Perintah LED",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "broker": "mqtt_broker_local",
+        "x": 420,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_status",
+        "type": "mqtt in",
+        "z": "tab_iot",
+        "name": "Status LED (feedback)",
+        "topic": "iot/kelas/status/led",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "inputs": 0,
+        "x": 200,
+        "y": 300,
+        "wires": [
+            [
+                "ui_text_status"
+            ]
+        ]
+    },
+    {
+        "id": "ui_text_status",
+        "type": "ui_text",
+        "z": "tab_iot",
+        "group": "grp_kontrol",
+        "order": 2,
+        "width": "6",
+        "height": "2",
+        "name": "Status LED",
+        "label": "Status LED",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 430,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "08a07ec510a26e52",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-sqlite": "2.0.1"
+        }
+    }
+]
